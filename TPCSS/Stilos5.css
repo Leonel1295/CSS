@@ -1,0 +1,17 @@
+#cabecera{
+    background-color: blue;
+    padding: 20px;
+    text-align: left;
+}
+
+#cuerpo{
+    background-color: green;
+    padding: 15px;
+    text-align: center;
+}
+
+#pie{
+    background-color: red;
+    padding: 30px;
+    text-align: right;
+}
